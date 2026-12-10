@@ -1,5 +1,6 @@
 {
   "name": "scribeline",
+  "displayName": "ScribeLine",
   "version": "0.1.0",
   "description": "Read your ScribeLine projects, crew hours, expenses, estimates, budgets, and outstanding invoices.",
   "author": {
