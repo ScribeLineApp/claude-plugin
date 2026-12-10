@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "scribeline": {
+      "type": "http",
+      "url": "https://mcp.scribeline.app"
+    }
+  }
+}

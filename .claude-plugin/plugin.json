@@ -1,0 +1,13 @@
+{
+  "name": "scribeline",
+  "version": "0.1.0",
+  "description": "Read your ScribeLine projects, crew hours, expenses, estimates, budgets, and outstanding invoices.",
+  "author": {
+    "name": "ScribeLine",
+    "url": "https://www.scribeline.app"
+  },
+  "homepage": "https://www.scribeline.app/help/connect-claude-or-chatgpt",
+  "privacyPolicyUrl": "https://www.scribeline.app/privacy",
+  "license": "Proprietary",
+  "skills": "./skills"
+}
